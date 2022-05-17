@@ -1,3 +1,6 @@
+# Fixes
+* Update other player cards to update the individual card count/probability
+
 # Basic:
 * Keypress inputs for cards instead of clicking buttons
 * % Probability of next card (2-9, Ace, 10s-K)
